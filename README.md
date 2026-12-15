@@ -40,6 +40,10 @@ style library.
 
 ## Run
 
+Plumeria is set up with [`npx @plumeria/init`](https://plumeria.dev/docs/api/migrate/init):
+`@plumeria/unplugin` in `vite.config.ts`, the recommended `@plumeria/eslint-plugin`
+rules in `eslint.config.mjs`, and `src/plumeria.d.ts`.
+
 ```sh
 npm install
 npm run dev      # gallery of every piece in 4:3 tiles, with a pause toggle
