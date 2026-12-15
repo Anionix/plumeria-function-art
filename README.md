@@ -74,3 +74,10 @@ message remain, and neither changes the CSS that is built:
   keyframes.
 - `validate-values` on values built from `calc(var(...))`, which it cannot
   evaluate.
+
+Both were checked against `@plumeria/eslint-plugin` 22.7.7, the latest release,
+and the rule on `main` as of 2026-12-15.
+
+## License
+
+[MIT](LICENSE)
