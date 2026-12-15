@@ -1,0 +1,29 @@
+{
+  "name": "plumeria-function-art",
+  "version": "0.1.0",
+  "description": "CSS-only function art written with Plumeria, for the Plumeria Showcase",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@plumeria/core": "^22.7.7",
+    "@plumeria/react": "^22.7.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@plumeria/eslint-plugin": "^22.7.7",
+    "@plumeria/unplugin": "^22.7.7",
+    "@types/react": "^19.3.4",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "private": true
+}
